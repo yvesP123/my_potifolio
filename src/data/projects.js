@@ -14,32 +14,33 @@ export const projects = [
     name: 'Minexx',
     period: '2024 — Present',
     logo: minexxLogo,
-    tagline: 'Mining operations & traceability dashboard',
+    tagline: 'Mineral traceability platform and mobile app',
     description:
-      'A management system used to monitor mining operations across Rwanda, covering data visualization, activity tracking, and reporting for site supervisors.',
+      'A digital platform that tracks minerals from mine to export, used by 150+ people at about 30 companies in 6 African countries: Rwanda, DRC, Gabon, Ghana, Togo and Niger.',
     points: [
-      'Built dashboards for monitoring mining operations in real time',
-      'Implemented data visualization and reporting features',
-      'Designed an intuitive interface for tracking mining activity',
-      'Integrated with existing mining management infrastructure',
+      'Built the mobile app for 3Ts and Gold, live on Google Play and the App Store',
+      'Built React dashboards and Node.js APIs, deployed on Google Cloud',
+      'Built blockchain anchoring (Hyperledger Fabric) to make traceability records tamper-evident',
+      'Integrating the platform with the Odoo ERP for purchase data (in testing)',
+      'Added tin price prediction, OCR document checks and live export maps',
     ],
     links: [
-      { label: 'Live demo', url: 'https://minexx.co/', kind: 'primary' },
+      { label: 'Website', url: 'https://minexx.co/', kind: 'primary' },
       {
-        label: 'Android app',
+        label: '3Ts Android app',
         url:
           'https://play.google.com/store/apps/details?id=com.appsheet.whitelabel.guid_68dd3f89_fa79_4ebd_a477_df2b67b8390c&hl=en',
         kind: 'store',
         icon: 'android',
       },
       {
-        label: 'Web app',
+        label: 'Dashboard demo',
         url: 'https://minexx-dashboard-demo.vercel.app/',
         kind: 'primary',
         icon: 'web',
       },
       {
-        label: 'iOS app',
+        label: '3Ts iOS app',
         url: 'https://apps.apple.com/us/app/minexx-3ts/id6444720283',
         kind: 'store',
         icon: 'apple',
